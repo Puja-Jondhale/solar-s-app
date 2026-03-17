@@ -143,21 +143,36 @@
 
 @media(max-width:900px){
 
-.process-top{
-  flex-direction:column;
-}
+@media (max-width: 900px){
 
-.process-cards{
-  flex-wrap:wrap;
-}
+  .process-section{
+    padding:40px 20px; /* reduce side padding */
+  }
 
-.card{
-  flex:1 1 100%;
-  height:auto;
-}
+  .process-top{
+    flex-direction:column;
+    text-align:center;
+  }
 
-.tags{
-  flex-wrap:wrap;
+  .process-cards{
+    flex-direction:column;
+    align-items:center; /* ✅ centers cards */
+    gap:20px;
+  }
+
+  .card{
+    width:100%;
+    max-width:350px; /* ✅ controls size */
+    height:auto;
+    transform:none; /* optional: remove slide offset for clean look */
+    margin:0 auto; /* ✅ extra centering */
+  }
+
+  .tags{
+    flex-wrap:wrap;
+    justify-content:center; /* optional for nicer look */
+  }
+
 }
 
 }
